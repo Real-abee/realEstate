@@ -1,0 +1,59 @@
+[
+  {
+    "id": "1",
+    "title": "Green Valley Agricultural Land",
+    "price": 15000000,
+    "priceUnit": "per acre",
+    "size": "5.2 acres",
+    "location": "Abuja, Nigeria",
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600",
+    "type": "Agricultural",
+    "zoning": "Farming",
+    "roadAccess": "Tarmac road",
+    "utilities": "Water, Electricity nearby",
+    "description": "Prime agricultural land with rich soil, perfect for crop farming or livestock.",
+    "agent": {
+      "name": "Your Name",
+      "phone": "+234 812 345 6789",
+      "photo": "https://randomuser.me/api/portraits/men/32.jpg"
+    }
+  },
+  {
+    "id": "2",
+    "title": "Sunset View Residential Plots",
+    "price": 8500000,
+    "priceUnit": "per plot",
+    "size": "800 sqm",
+    "location": "Lagos, Ibeju-Lekki",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600",
+    "type": "Residential",
+    "zoning": "Residential",
+    "roadAccess": "Murram road, soon to be tarmacked",
+    "utilities": "Water, electricity, sewer",
+    "description": "Well-planned gated community plots, ready to build your dream home.",
+    "agent": {
+      "name": "Your Name",
+      "phone": "+234 812 345 6789",
+      "photo": "https://randomuser.me/api/portraits/men/32.jpg"
+    }
+  },
+  {
+    "id": "3",
+    "title": "Industrial Hub – Commercial Land",
+    "price": 50000000,
+    "priceUnit": "per acre",
+    "size": "10 acres",
+    "location": "Ogun State, Mowe",
+    "image": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600",
+    "type": "Commercial",
+    "zoning": "Industrial",
+    "roadAccess": "Highway frontage",
+    "utilities": "3-phase power, water, fiber optics",
+    "description": "Perfect for warehouse, factory, or logistics park. Near Lagos-Ibadan expressway.",
+    "agent": {
+      "name": "Abraham James",
+      "phone": "+234 7014604466",
+      "photo": "https://randomuser.me/api/portraits/men/32.jpg"
+    }
+  }
+]

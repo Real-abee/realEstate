@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Banah Realty theme (land focus) */
+  --color-primary: 46 90 42;     /* #2E5A2A – earthy green */
+  --color-secondary: 212 163 115; /* #D4A373 – warm sand */
+  --color-background: 252 249 242; /* #FCF9F2 – soft cream */
+  --color-text: 42 43 42;         /* #2A2B2A – dark olive */
+  --color-accent: 196 154 108;    /* #C49A6C – muted gold */
+  --color-card-bg: 255 255 255;
+  --transition-default: all 0.3s ease;
+}
+
+.dark {
+  --color-background: 18 18 18;
+  --color-card-bg: 30 30 30;
+  --color-text: 230 230 230;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: rgb(var(--color-background));
+  color: rgb(var(--color-text));
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+}
+
+.glass-nav {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.7);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.property-card {
+  transition: transform 0.25s ease, box-shadow 0.3s ease;
+   background-color: white !important;
+}
+.property-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.15);
+}
